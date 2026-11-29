@@ -23,7 +23,7 @@ export const contactDataEN: ContactInfo = {
   location: "Serpong, South Tangerang, Indonesia",
   linkedin: "https://www.linkedin.com/in/handikasinaga",
   github: "https://github.com/handikasinaga",
-  cvUrl: "https://drive.google.com/file/d/1nAtYP-Pxg6rC4X-wh6P-fAYxnh4HoefI/view?usp=sharing",
+  cvUrl: "https://drive.google.com/file/d/1jO_CqiLyMn7G1HRT11FsLk-57HI9T2WJ/view?usp=sharing",
   avatarUrl: "/images/profile.jpg?v=2",
   summary:
     "Bachelor of Informatics Engineering graduate from Universitas Pamulang (GPA: 3.59 / 4.00) with hands-on experience in AWS-based Cloud Engineering and DevOps. Experienced in designing and implementing AWS infrastructure (EC2, RDS MySQL, VPC, Auto Scaling, Load Balancer), managing deployments (Nginx, PM2, Docker) and CI/CD pipelines (Git, GitLab, GitHub) in Linux environments, as well as building monitoring and performance testing systems (Prometheus, Grafana, K6).",

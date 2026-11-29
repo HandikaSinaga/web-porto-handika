@@ -45,13 +45,13 @@ export const CV_OPTIONS = [
     id: "id",
     title: "CV Indonesia",
     subtitle: "Versi Bahasa Indonesia",
-    href: contactDataID.cvUrl || "https://drive.google.com/file/d/1IRCoEAEzW5jZE_GFdqTc6pR7S-ZG7imb/view?usp=sharing",
+    href: contactDataID.cvUrl || "https://drive.google.com/file/d/1cU_Teq4wFxn9oG_yztvzVjNM7xsMhcO3/view?usp=drive_link",
   },
   {
     id: "en",
     title: "CV English",
     subtitle: "English version",
-    href: contactDataEN.cvUrl || "https://drive.google.com/file/d/1nAtYP-Pxg6rC4X-wh6P-fAYxnh4HoefI/view?usp=sharing",
+    href: contactDataEN.cvUrl || "https://drive.google.com/file/d/1jO_CqiLyMn7G1HRT11FsLk-57HI9T2WJ/view?usp=sharing",
   },
 ] as const;
 
